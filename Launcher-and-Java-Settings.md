@@ -30,18 +30,18 @@
 
 ## MultiMC Guide
 
-#Installing MultiMC
+### Installing MultiMC
 
 Go to the website https://multimc.org , Click "Download & Install", Choose your operating system and download the program.
 Extract the program to where you want it, such as your desktop, although somewhere close to the root of your drive would be better.
 You have installed MultiMC!
 
-#Adding the Modpack to MultiMC
+### Adding the Modpack to MultiMC
 
 Hit "Add Instance" -> Click "CurseForge" -> Search for "MC Odyssey" -> Click the pack -> Click "Ok" and wait for the pack to finish downloading.
 You have now installed the Modpack!
 
-#Allocating More RAM
+### Allocating More RAM
 
 Right-click your MC Odyssey Instance -> Click Edit Instance -> Click Settings -> Tick "Memory"
 Change the field "Maximum Memory Allocation" to your desired RAM amount in megabytes (1024 x gigabytes)
@@ -49,7 +49,7 @@ Example: 8096MB
 
 You will NOT need more than 8096MB to play MC Odyssey Lite. You will however want at least 7GB to play optimally, in the future allocating more is appreciated.
 
-# Custom JVM Arguments
+### Custom JVM Arguments
 
 Right-click your MC Odyssey Instance - Click Edit Instance -> Click Settings -> Tick "Java arguments"
 Add this to the text box below "Java arguments":
@@ -58,7 +58,7 @@ Add this to the text box below "Java arguments":
 
 These JVM arguments improve performance and Java's garbage collection. They are recommended by CPW in [this Reddit Post](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/?ref=share&ref_source=embed&utm_content=body&utm_medium=post_embed&utm_name=b3b9b39eb4e14a5cac26c36a4d1fe148&utm_source=embedly&utm_term=5jhuk9)
 
-#Fixing Modpack Installation
+### Fixing Modpack Installation
 
 Sadly, MultiMC offers no built-in way of repairing your instances. You will have to completely reinstall the pack.
 Right-click your MC Odyssey Instance -> Click "Delete" -> Click "Yes"
